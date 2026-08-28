@@ -9,6 +9,7 @@
 /* Flex items must be allowed to shrink at narrow breakpoints. */
 .workspace,.topbar,.search-trigger,.search-trigger span{min-width:0}
 .top-actions{flex:none}
+#ai,#notebook,#bookmarks{scroll-margin-top:88px}
 
 /* Detailed lesson reference system */
 .deep-guide{margin-top:30px;border-top:1px solid var(--border)}
