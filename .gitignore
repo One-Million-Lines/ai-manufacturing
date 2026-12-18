@@ -5,3 +5,8 @@ dist
 playwright-report
 test-results
 coverage
+
+# TypeScript build cache
+*.tsbuildinfo
+/vite.config.js
+/vite.config.d.ts

@@ -6,7 +6,7 @@
   "homepage": "/demo/ai-manufacturing",
   "scripts": {
     "dev": "vite --port 5314",
-    "build": "tsc -b && vite build",
+    "build": "tsc --noEmit -p tsconfig.app.json && tsc --noEmit -p tsconfig.node.json && vite build",
     "lint": "eslint .",
     "test": "vitest run",
     "preview": "vite preview --port 4314"

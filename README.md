@@ -29,7 +29,7 @@ It contains no backend, account, telemetry, production connection, API key, or h
 Requires Node.js 20 or newer.
 
 ```bash
-npm install
+npm ci --include=dev
 npm run dev
 ```
 
